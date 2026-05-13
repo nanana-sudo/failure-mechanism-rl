@@ -1,0 +1,141 @@
+[
+    {
+        "cluster": 13,
+        "failure_count": 4007,
+        "success_count": 36,
+        "failure_contribution": 0.05310092109090406,
+        "avg_terminal_proximity": 0.951430830001965,
+        "score": 0.0505218534273877,
+        "outgoing_transition_counts": [
+            {"to_cluster": 13, "count": 3222}, {"to_cluster":  8, "count":  391}, {"to_cluster": 16, "count":  104},
+            {"to_cluster": 17, "count":   44}, {"to_cluster":  5, "count":   31}, {"to_cluster": 15, "count":   20},
+            {"to_cluster": 18, "count":   20}, {"to_cluster": 12, "count":    4}, {"to_cluster":  6, "count":    3},
+            {"to_cluster":  0, "count":    2}, {"to_cluster": 19, "count":    2}, {"to_cluster":  3, "count":    1}
+        ]
+    },
+    {
+        "cluster": 8,
+        "failure_count": 3377,
+        "success_count": 77,
+        "failure_contribution": 0.04164146340337317,
+        "avg_terminal_proximity": 0.8628997557681162,
+        "score": 0.03593240860059766,
+        "outgoing_transition_counts": [
+            {"to_cluster":  8, "count": 2381}, {"to_cluster": 13, "count":  548}, {"to_cluster":  3, "count":  244},
+            {"to_cluster": 17, "count":   38}, {"to_cluster":  6, "count":   36}, {"to_cluster":  5, "count":   27},
+            {"to_cluster": 15, "count":   27}, {"to_cluster": 19, "count":   26}, {"to_cluster": 16, "count":   25},
+            {"to_cluster": 12, "count":   15}, {"to_cluster":  0, "count":    7}
+        ]
+    },
+    {
+        "cluster": 18,
+        "failure_count": 2939,
+        "success_count": 409,
+        "failure_contribution": 0.013441395995216793,
+        "avg_terminal_proximity": 0.5922098832035807,
+        "score": 0.007960127552420414,
+        "outgoing_transition_counts": [
+            {"to_cluster": 18, "count": 1649}, {"to_cluster": 16, "count":  403}, {"to_cluster":  4, "count":  291},
+            {"to_cluster":  9, "count":  218}, {"to_cluster":  7, "count":  202}, {"to_cluster":  5, "count":   99},
+            {"to_cluster": 13, "count":   39}, {"to_cluster":  8, "count":   17}, {"to_cluster": 12, "count":    9},
+            {"to_cluster": 17, "count":    5}, {"to_cluster":  0, "count":    2}, {"to_cluster":  2, "count":    1},
+            {"to_cluster": 14, "count":    1}
+        ]
+    },
+    {
+        "cluster": 6,
+        "failure_count": 3775,
+        "success_count": 559,
+        "failure_contribution": 0.01502082450332655,
+        "avg_terminal_proximity": 0.458987360418144,
+        "score": 0.006894368590086031,
+        "outgoing_transition_counts": [
+            {"to_cluster":  6, "count": 1668}, {"to_cluster": 10, "count": 1069}, {"to_cluster": 19, "count":  281},
+            {"to_cluster":  3, "count":  256}, {"to_cluster": 15, "count":  231}, {"to_cluster":  0, "count":   86},
+            {"to_cluster":  8, "count":   75}, {"to_cluster": 17, "count":   60}, {"to_cluster": 11, "count":   24},
+            {"to_cluster":  5, "count":   13}, {"to_cluster": 13, "count":   12}
+        ]
+    },
+    {
+        "cluster": 16,
+        "failure_count": 4142,
+        "success_count": 617,
+        "failure_contribution": 0.016237471547755906,
+        "avg_terminal_proximity": 0.4048874476600403,
+        "score": 0.006574348411423413,
+        "outgoing_transition_counts": [
+            {"to_cluster": 16, "count": 2722}, {"to_cluster": 18, "count":  531}, {"to_cluster":  7, "count":  412},
+            {"to_cluster":  5, "count":  175}, {"to_cluster":  4, "count":  140}, {"to_cluster": 19, "count":   58},
+            {"to_cluster": 12, "count":   39}, {"to_cluster":  8, "count":   23}, {"to_cluster":  0, "count":   22},
+            {"to_cluster": 13, "count":   14}, {"to_cluster":  3, "count":    2}, {"to_cluster":  9, "count":    1}
+        ]
+    },
+    {
+        "cluster": 9,
+        "failure_count": 1808,
+        "success_count": 243,
+        "failure_contribution": 0.008842591797443108,
+        "avg_terminal_proximity": 0.7200028771391126,
+        "score": 0.0063666915355257555,
+        "outgoing_transition_counts": [
+            {"to_cluster":  9, "count": 1123}, {"to_cluster":  4, "count":  364}, {"to_cluster": 18, "count":  171},
+            {"to_cluster":  7, "count":   75}, {"to_cluster":  2, "count":   53}, {"to_cluster": 12, "count":    5},
+            {"to_cluster": 16, "count":    5}, {"to_cluster": 13, "count":    4}, {"to_cluster": 14, "count":    3}
+        ]
+    },
+    {
+        "cluster": 2,
+        "failure_count": 3327,
+        "success_count": 566,
+        "failure_contribution": 0.008348913851452734,
+        "avg_terminal_proximity": 0.5576011806572704,
+        "score": 0.004655364220775883,
+        "outgoing_transition_counts": [
+            {"to_cluster":  2, "count": 1996}, {"to_cluster": 14, "count": 1149}, {"to_cluster": 12, "count":   72},
+            {"to_cluster":  9, "count":   47}, {"to_cluster":  7, "count":   30}, {"to_cluster": 18, "count":   16},
+            {"to_cluster": 16, "count":   14}, {"to_cluster":  4, "count":    2}, {"to_cluster": 19, "count":    1}
+        ]
+    },
+    {
+        "cluster": 3,
+        "failure_count": 3544,
+        "success_count": 619,
+        "failure_contribution": 0.007821245573454115,
+        "avg_terminal_proximity": 0.5346663868676199,
+        "score": 0.004181757111563078,
+        "outgoing_transition_counts": [
+            {"to_cluster":  3, "count": 2325}, {"to_cluster":  6, "count":  827}, {"to_cluster":  8, "count":  249},
+            {"to_cluster": 10, "count":   83}, {"to_cluster": 15, "count":   20}, {"to_cluster": 19, "count":   19},
+            {"to_cluster":  0, "count":    7}, {"to_cluster":  5, "count":    6}, {"to_cluster": 17, "count":    6},
+            {"to_cluster": 13, "count":    2}
+        ]
+    },
+    {
+        "cluster": 0,
+        "failure_count": 3947,
+        "success_count": 425,
+        "failure_contribution": 0.026336528295266195,
+        "avg_terminal_proximity": 0.15022903515986294,
+        "score": 0.0039565112352582706,
+        "outgoing_transition_counts": [
+            {"to_cluster":  0, "count": 1655}, {"to_cluster": 19, "count": 1655}, {"to_cluster":  6, "count":  190},
+            {"to_cluster": 16, "count":  175}, {"to_cluster":  5, "count":   91}, {"to_cluster": 17, "count":   75},
+            {"to_cluster": 15, "count":   67}, {"to_cluster":  8, "count":   25}, {"to_cluster":  3, "count":   11},
+            {"to_cluster": 13, "count":    2}, {"to_cluster": 18, "count":    1}
+        ]
+    },
+    {
+        "cluster": 19,
+        "failure_count": 3649,
+        "success_count": 481,
+        "failure_contribution": 0.018475599632487037,
+        "avg_terminal_proximity": 0.1683192714773431,
+        "score": 0.003109799470247286,
+        "outgoing_transition_counts": [
+            {"to_cluster":  0, "count": 1649}, {"to_cluster": 19, "count": 1299}, {"to_cluster":  5, "count":  292},
+            {"to_cluster": 16, "count":  138}, {"to_cluster":  6, "count":  112}, {"to_cluster": 15, "count":  103},
+            {"to_cluster":  3, "count":   26}, {"to_cluster":  8, "count":   16}, {"to_cluster": 17, "count":    9},
+            {"to_cluster": 13, "count":    3}, {"to_cluster": 12, "count":    1}, {"to_cluster": 18, "count":    1}
+        ]
+    }
+]

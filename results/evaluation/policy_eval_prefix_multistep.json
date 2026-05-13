@@ -1,0 +1,276 @@
+{
+  "config": {
+    "env_id": "Hopper-v5",
+    "episodes": 20,
+    "beta": 0.3,
+    "top_k": 4,
+    "deterministic": true
+  },
+  "baseline": {
+    "avg_reward": 1457.273965343708,
+    "std_reward": 359.1212601885259,
+    "avg_episode_length": 458.25,
+    "failure_rate": 1.0,
+    "success_rate": 0.0,
+    "avg_trigger_count": 0.0
+  },
+  "intervention": {
+    "avg_reward": 1348.8219814126662,
+    "std_reward": 339.93884863941935,
+    "avg_episode_length": 432.25,
+    "failure_rate": 1.0,
+    "success_rate": 0.0,
+    "avg_trigger_count": 21.6
+  },
+  "comparison": {
+    "reward_delta": -108.4519839310417,
+    "episode_length_delta": -26.0,
+    "failure_rate_delta": 0.0,
+    "failure_rate_reduction": 0.0,
+    "trigger_count_delta": 21.6
+  },
+  "baseline_episode_results": [
+    {
+      "episode_reward": 1706.2108428261581,
+      "episode_length": 532,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 2205.1393005092377,
+      "episode_length": 708,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1006.3049585914083,
+      "episode_length": 309,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1140.9615366575097,
+      "episode_length": 357,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1012.6847299157943,
+      "episode_length": 312,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1380.661449175638,
+      "episode_length": 436,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1296.7131239076105,
+      "episode_length": 400,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1667.2969964614847,
+      "episode_length": 525,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 2373.0587311949143,
+      "episode_length": 765,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1476.4352804938344,
+      "episode_length": 473,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 873.473303721101,
+      "episode_length": 277,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1398.6045356409886,
+      "episode_length": 441,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1374.636919076816,
+      "episode_length": 430,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1673.1063697625286,
+      "episode_length": 519,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1385.964858185609,
+      "episode_length": 437,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1432.3663249478311,
+      "episode_length": 434,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1474.9928247371622,
+      "episode_length": 467,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1189.7052455823143,
+      "episode_length": 374,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1374.715793071948,
+      "episode_length": 420,
+      "failed": true,
+      "trigger_count": 0
+    },
+    {
+      "episode_reward": 1702.4461824142713,
+      "episode_length": 549,
+      "failed": true,
+      "trigger_count": 0
+    }
+  ],
+  "intervention_episode_results": [
+    {
+      "episode_reward": 1542.5052468089507,
+      "episode_length": 492,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 2111.4794771589036,
+      "episode_length": 686,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 819.1921689087948,
+      "episode_length": 263,
+      "failed": true,
+      "trigger_count": 14
+    },
+    {
+      "episode_reward": 1011.7036247157863,
+      "episode_length": 325,
+      "failed": true,
+      "trigger_count": 12
+    },
+    {
+      "episode_reward": 1013.4530280764243,
+      "episode_length": 312,
+      "failed": true,
+      "trigger_count": 62
+    },
+    {
+      "episode_reward": 1288.0636251483204,
+      "episode_length": 414,
+      "failed": true,
+      "trigger_count": 13
+    },
+    {
+      "episode_reward": 1297.3894957627274,
+      "episode_length": 400,
+      "failed": true,
+      "trigger_count": 59
+    },
+    {
+      "episode_reward": 1586.3404447152564,
+      "episode_length": 506,
+      "failed": true,
+      "trigger_count": 14
+    },
+    {
+      "episode_reward": 2171.5806237318598,
+      "episode_length": 718,
+      "failed": true,
+      "trigger_count": 12
+    },
+    {
+      "episode_reward": 1295.2005017640465,
+      "episode_length": 425,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 872.5802134872421,
+      "episode_length": 277,
+      "failed": true,
+      "trigger_count": 52
+    },
+    {
+      "episode_reward": 1285.2759861865009,
+      "episode_length": 414,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 1369.8276182150962,
+      "episode_length": 429,
+      "failed": true,
+      "trigger_count": 29
+    },
+    {
+      "episode_reward": 1594.5984111684509,
+      "episode_length": 501,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 1278.3782228316188,
+      "episode_length": 412,
+      "failed": true,
+      "trigger_count": 10
+    },
+    {
+      "episode_reward": 1332.6773749031295,
+      "episode_length": 413,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 1306.214634089536,
+      "episode_length": 423,
+      "failed": true,
+      "trigger_count": 11
+    },
+    {
+      "episode_reward": 1185.6336126627994,
+      "episode_length": 373,
+      "failed": true,
+      "trigger_count": 55
+    },
+    {
+      "episode_reward": 1068.4351361141937,
+      "episode_length": 352,
+      "failed": true,
+      "trigger_count": 12
+    },
+    {
+      "episode_reward": 1545.910181803688,
+      "episode_length": 510,
+      "failed": true,
+      "trigger_count": 11
+    }
+  ]
+}

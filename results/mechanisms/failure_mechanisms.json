@@ -1,0 +1,506 @@
+[
+    {
+        "mechanism"             : [13, 8, 13],
+        "length"                : 3,
+        "support"               : 137,
+        "avg_terminal_proximity": 0.5000000000000003,
+        "avg_pattern_score"     : 0.04209369500097868,
+        "mechanism_score"       : 2.8834181075670418,
+        "transitions"           : [ {"from": 13, "to": 8, "count": 417}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [13, 8],
+        "length"                : 2,
+        "support"               : 132,
+        "avg_terminal_proximity": 0.5025252525252525,
+        "avg_pattern_score"     : 0.039214152966888675,
+        "mechanism_score"       : 2.6012054801369486,
+        "transitions"           : [ {"from": 13, "to": 8, "count": 417} ]
+    },
+    {
+        "mechanism"             : [8, 13],
+        "length"                : 2,
+        "support"               : 144,
+        "avg_terminal_proximity": 0.4131944444444451,
+        "avg_pattern_score"     : 0.03921415296688865,
+        "mechanism_score"       : 2.333242101529878,
+        "transitions"           : [ {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [8, 13, 8],
+        "length"                : 3,
+        "support"               : 120,
+        "avg_terminal_proximity": 0.5041666666666667,
+        "avg_pattern_score"     : 0.036406367556298266,
+        "mechanism_score"       : 2.202585237156045,
+        "transitions"           : [ {"from": 8, "to": 13, "count": 565}, {"from": 13, "to": 8, "count": 417} ]
+    },
+    {
+        "mechanism"             : [18, 13],
+        "length"                : 2,
+        "support"               : 30,
+        "avg_terminal_proximity": 0.7944444444444443,
+        "avg_pattern_score"     : 0.022568791707336045,
+        "mechanism_score"       : 0.537889535691509,
+        "transitions"           : [ {"from": 18, "to": 13, "count": 51} ]
+    },
+    {
+        "mechanism"             : [13, 18, 13],
+        "length"                : 3,
+        "support"               : 7,
+        "avg_terminal_proximity": 0.8571428571428571,
+        "avg_pattern_score"     : 0.030219151703322004,
+        "mechanism_score"       : 0.181314910219932,
+        "transitions"           : [ {"from": 13, "to": 18, "count": 37}, {"from": 18, "to": 13, "count": 51} ]
+    },
+    {
+        "mechanism"             : [9, 18, 13],
+        "length"                : 3,
+        "support"               : 14,
+        "avg_terminal_proximity": 0.7261904761904762,
+        "avg_pattern_score"     : 0.016310475764632817,
+        "mechanism_score"       : 0.16582317027376697,
+        "transitions"           : [ {"from": 9, "to": 18, "count": 225}, {"from": 18, "to": 13, "count": 51} ]
+    },
+    {
+        "mechanism"             : [13, 16],
+        "length"                : 2,
+        "support"               : 14,
+        "avg_terminal_proximity": 0.5119047619047619,
+        "avg_pattern_score"     : 0.019360155534764632,
+        "mechanism_score"       : 0.13874778133247986,
+        "transitions"           : [ {"from": 13, "to": 16, "count": 108} ]
+    },
+    {
+        "mechanism"             : [18, 13, 8],
+        "length"                : 3,
+        "support"               : 8,
+        "avg_terminal_proximity": 0.5625,
+        "avg_pattern_score"     : 0.025245783264299076,
+        "mechanism_score"       : 0.11360602468934584,
+        "transitions"           : [ {"from": 18, "to": 13, "count": 51}, {"from": 13, "to": 8, "count": 417} ]
+    },
+    {
+        "mechanism"             : [16, 18, 13],
+        "length"                : 3,
+        "support"               : 9,
+        "avg_terminal_proximity": 0.8518518518518519,
+        "avg_pattern_score"     : 0.014084898873484686,
+        "mechanism_score"       : 0.10798422469671592,
+        "transitions"           : [ {"from": 16, "to": 18, "count": 606}, {"from": 18, "to": 13, "count": 51} ]
+    },
+    {
+        "mechanism"             : [13, 18],
+        "length"                : 2,
+        "support"               : 10,
+        "avg_terminal_proximity": 0.4333333333333334,
+        "avg_pattern_score"     : 0.022568791707336035,
+        "mechanism_score"       : 0.09779809739845616,
+        "transitions"           : [ {"from": 13, "to": 18, "count": 37} ]
+    },
+    {
+        "mechanism"             : [16, 13],
+        "length"                : 2,
+        "support"               : 6,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.01936015553476463,
+        "mechanism_score"       : 0.07744062213905852,
+        "transitions"           : [ {"from": 16, "to": 13, "count": 17} ]
+    },
+    {
+        "mechanism"             : [2, 8, 13],
+        "length"                : 3,
+        "support"               : 9,
+        "avg_terminal_proximity": 0.3333333333333333,
+        "avg_pattern_score"     : 0.024011757414084452,
+        "mechanism_score"       : 0.07203527224225335,
+        "transitions"           : [ {"from": 2, "to": 8, "count": 92}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [13, 16, 18],
+        "length"                : 3,
+        "support"               : 9,
+        "avg_terminal_proximity": 0.5555555555555556,
+        "avg_pattern_score"     : 0.014084898873484682,
+        "mechanism_score"       : 0.07042449436742342,
+        "transitions"           : [ {"from": 13, "to": 16, "count": 108}, {"from": 16, "to": 18, "count": 606} ]
+    },
+    {
+        "mechanism"             : [8, 13, 18],
+        "length"                : 3,
+        "support"               : 6,
+        "avg_terminal_proximity": 0.4444444444444444,
+        "avg_pattern_score"     : 0.025245783264299087,
+        "mechanism_score"       : 0.06732208870479756,
+        "transitions"           : [ {"from": 8, "to": 13, "count": 565}, {"from": 13, "to": 18, "count": 37} ]
+    },
+    {
+        "mechanism"             : [18, 8, 13],
+        "length"                : 3,
+        "support"               : 6,
+        "avg_terminal_proximity": 0.4444444444444444,
+        "avg_pattern_score"     : 0.025245783264299076,
+        "mechanism_score"       : 0.06732208870479753,
+        "transitions"           : [ {"from": 18, "to": 8, "count": 25}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [8, 13, 16],
+        "length"                : 3,
+        "support"               : 7,
+        "avg_terminal_proximity": 0.38095238095238093,
+        "avg_pattern_score"     : 0.022938974434675737,
+        "mechanism_score"       : 0.06117059849246863,
+        "transitions"           : [ {"from": 8, "to": 13, "count": 565}, {"from": 13, "to": 16, "count": 108} ]
+    },
+    {
+        "mechanism"             : [16, 8, 13],
+        "length"                : 3,
+        "support"               : 4,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.022938974434675734,
+        "mechanism_score"       : 0.06117059849246862,
+        "transitions"           : [ {"from": 16, "to": 8, "count": 25}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [9, 13],
+        "length"                : 2,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.7777777777777777,
+        "avg_pattern_score"     : 0.023771357900306083,
+        "mechanism_score"       : 0.055466501767380855,
+        "transitions"           : [ {"from": 9, "to": 13, "count": 9} ]
+    },
+    {
+        "mechanism"             : [13, 16, 13],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 1.0,
+        "avg_pattern_score"     : 0.02759505233434469,
+        "mechanism_score"       : 0.05519010466868938,
+        "transitions"           : [ {"from": 13, "to": 16, "count": 108}, {"from": 16, "to": 13, "count": 17} ]
+    },
+    {
+        "mechanism"             : [18, 9],
+        "length"                : 2,
+        "support"               : 18,
+        "avg_terminal_proximity": 0.6203703703703705,
+        "avg_pattern_score"     : 0.004699958705581057,
+        "mechanism_score"       : 0.052482872212321806,
+        "transitions"           : [ {"from": 18, "to": 9, "count": 380} ]
+    },
+    {
+        "mechanism"             : [3, 8, 13],
+        "length"                : 3,
+        "support"               : 4,
+        "avg_terminal_proximity": 0.49999999999999994,
+        "avg_pattern_score"     : 0.023655970507859114,
+        "mechanism_score"       : 0.04731194101571822,
+        "transitions"           : [ {"from": 3, "to": 8, "count": 250}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [13, 18, 9],
+        "length"                : 3,
+        "support"               : 6,
+        "avg_terminal_proximity": 0.47222222222222227,
+        "avg_pattern_score"     : 0.01631047576463281,
+        "mechanism_score"       : 0.04621301466645963,
+        "transitions"           : [ {"from": 13, "to": 18, "count": 37}, {"from": 18, "to": 9, "count": 380} ]
+    },
+    {
+        "mechanism"             : [0, 8, 13],
+        "length"                : 3,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.7777777777777777,
+        "avg_pattern_score"     : 0.019735261605557892,
+        "mechanism_score"       : 0.046048943746301745,
+        "transitions"           : [ {"from": 0, "to": 8, "count": 25}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [18, 9, 13],
+        "length"                : 3,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.7777777777777777,
+        "avg_pattern_score"     : 0.016310475764632817,
+        "mechanism_score"       : 0.03805777678414323,
+        "transitions"           : [ {"from": 18, "to": 9, "count": 380}, {"from": 9, "to": 13, "count": 9} ]
+    },
+    {
+        "mechanism"             : [6, 13],
+        "length"                : 2,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.611111111111111,
+        "avg_pattern_score"     : 0.02024522098966113,
+        "mechanism_score"       : 0.037116238481045394,
+        "transitions"           : [ {"from": 6, "to": 13, "count": 56} ]
+    },
+    {
+        "mechanism"             : [9, 18],
+        "length"                : 2,
+        "support"               : 14,
+        "avg_terminal_proximity": 0.4880952380952381,
+        "avg_pattern_score"     : 0.004699958705581057,
+        "mechanism_score"       : 0.03211638448813722,
+        "transitions"           : [ {"from": 9, "to": 18, "count": 225} ]
+    },
+    {
+        "mechanism"             : [13, 0, 13],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.023952774527868564,
+        "mechanism_score"       : 0.03193703270382475,
+        "transitions"           : [ {"from": 13, "to": 0, "count": 5}, {"from": 0, "to": 13, "count": 4} ]
+    },
+    {
+        "mechanism"             : [18, 13, 16],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 1.0,
+        "avg_pattern_score"     : 0.014084898873484682,
+        "mechanism_score"       : 0.028169797746969365,
+        "transitions"           : [ {"from": 18, "to": 13, "count": 51}, {"from": 13, "to": 16, "count": 108} ]
+    },
+    {
+        "mechanism"             : [16, 18],
+        "length"                : 2,
+        "support"               : 15,
+        "avg_terminal_proximity": 0.5111111111111111,
+        "avg_pattern_score"     : 0.0036230717972625327,
+        "mechanism_score"       : 0.02777688377901275,
+        "transitions"           : [ {"from": 16, "to": 18, "count": 606} ]
+    },
+    {
+        "mechanism"             : [16, 18, 9],
+        "length"                : 3,
+        "support"               : 10,
+        "avg_terminal_proximity": 0.6833333333333332,
+        "avg_pattern_score"     : 0.003987711006740832,
+        "mechanism_score"       : 0.02724935854606235,
+        "transitions"           : [ {"from": 16, "to": 18, "count": 606}, {"from": 18, "to": 9, "count": 380} ]
+    },
+    {
+        "mechanism"             : [9, 8, 13],
+        "length"                : 3,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.3333333333333333,
+        "avg_pattern_score"     : 0.02613769429723851,
+        "mechanism_score"       : 0.02613769429723851,
+        "transitions"           : [ {"from": 9, "to": 8, "count": 5}, {"from": 8, "to": 13, "count": 565} ]
+    },
+    {
+        "mechanism"             : [18, 8],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.75,
+        "avg_pattern_score"     : 0.01596711310879257,
+        "mechanism_score"       : 0.023950669663188855,
+        "transitions"           : [ {"from": 18, "to": 8, "count": 25} ]
+    },
+    {
+        "mechanism"             : [18, 9, 18],
+        "length"                : 3,
+        "support"               : 11,
+        "avg_terminal_proximity": 0.45454545454545453,
+        "avg_pattern_score"     : 0.004715973981935741,
+        "mechanism_score"       : 0.023579869909678704,
+        "transitions"           : [ {"from": 18, "to": 9, "count": 380}, {"from": 9, "to": 18, "count": 225} ]
+    },
+    {
+        "mechanism"             : [16, 13, 8],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.5,
+        "avg_pattern_score"     : 0.022938974434675734,
+        "mechanism_score"       : 0.022938974434675734,
+        "transitions"           : [ {"from": 16, "to": 13, "count": 17}, {"from": 13, "to": 8, "count": 417} ]
+    },
+    {
+        "mechanism"             : [9, 13, 8],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.41666666666666663,
+        "avg_pattern_score"     : 0.02613769429723851,
+        "mechanism_score"       : 0.021781411914365424,
+        "transitions"           : [ {"from": 9, "to": 13, "count": 9}, {"from": 13, "to": 8, "count": 417} ]
+    },
+    {
+        "mechanism"             : [6, 13, 16],
+        "length"                : 3,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.5555555555555555,
+        "avg_pattern_score"     : 0.012906938142615764,
+        "mechanism_score"       : 0.021511563571026272,
+        "transitions"           : [ {"from": 6, "to": 13, "count": 56}, {"from": 13, "to": 16, "count": 108} ]
+    },
+    {
+        "mechanism"             : [13, 18, 16],
+        "length"                : 3,
+        "support"               : 4,
+        "avg_terminal_proximity": 0.37499999999999994,
+        "avg_pattern_score"     : 0.014084898873484682,
+        "mechanism_score"       : 0.021127348310227022,
+        "transitions"           : [ {"from": 13, "to": 18, "count": 37}, {"from": 18, "to": 16, "count": 490} ]
+    },
+    {
+        "mechanism"             : [0, 13],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.015004156967121861,
+        "mechanism_score"       : 0.020005542622829147,
+        "transitions"           : [ {"from": 0, "to": 13, "count": 4} ]
+    },
+    {
+        "mechanism"             : [3, 6, 13],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.75,
+        "avg_pattern_score"     : 0.01331258657733121,
+        "mechanism_score"       : 0.019968879865996814,
+        "transitions"           : [ {"from": 3, "to": 6, "count": 882}, {"from": 6, "to": 13, "count": 56} ]
+    },
+    {
+        "mechanism"             : [18, 16, 13],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.014084898873484686,
+        "mechanism_score"       : 0.018779865164646248,
+        "transitions"           : [ {"from": 18, "to": 16, "count": 490}, {"from": 16, "to": 13, "count": 17} ]
+    },
+    {
+        "mechanism"             : [6, 13, 18],
+        "length"                : 3,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.38888888888888884,
+        "avg_pattern_score"     : 0.014547168111078451,
+        "mechanism_score"       : 0.016971696129591523,
+        "transitions"           : [ {"from": 6, "to": 13, "count": 56}, {"from": 13, "to": 18, "count": 37} ]
+    },
+    {
+        "mechanism"             : [8, 13, 0],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.41666666666666663,
+        "avg_pattern_score"     : 0.019735261605557892,
+        "mechanism_score"       : 0.01644605133796491,
+        "transitions"           : [ {"from": 8, "to": 13, "count": 565}, {"from": 13, "to": 0, "count": 5} ]
+    },
+    {
+        "mechanism"             : [18, 16],
+        "length"                : 2,
+        "support"               : 9,
+        "avg_terminal_proximity": 0.48148148148148145,
+        "avg_pattern_score"     : 0.003623071797262533,
+        "mechanism_score"       : 0.015699977788137642,
+        "transitions"           : [ {"from": 18, "to": 16, "count": 490} ]
+    },
+    {
+        "mechanism"             : [16, 8],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.5,
+        "avg_pattern_score"     : 0.013472380649767595,
+        "mechanism_score"       : 0.013472380649767595,
+        "transitions"           : [ {"from": 16, "to": 8, "count": 25} ]
+    },
+    {
+        "mechanism"             : [13, 0],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.41666666666666663,
+        "avg_pattern_score"     : 0.015004156967121861,
+        "mechanism_score"       : 0.012503464139268217,
+        "transitions"           : [ {"from": 13, "to": 0, "count": 5} ]
+    },
+    {
+        "mechanism"             : [18, 16, 18],
+        "length"                : 3,
+        "support"               : 6,
+        "avg_terminal_proximity": 0.4444444444444444,
+        "avg_pattern_score"     : 0.003972315071775578,
+        "mechanism_score"       : 0.010592840191401541,
+        "transitions"           : [ {"from": 18, "to": 16, "count": 490}, {"from": 16, "to": 18, "count": 606} ]
+    },
+    {
+        "mechanism"             : [16, 13, 16],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.41666666666666663,
+        "avg_pattern_score"     : 0.01245965973723534,
+        "mechanism_score"       : 0.01038304978102945,
+        "transitions"           : [ {"from": 16, "to": 13, "count": 17}, {"from": 13, "to": 16, "count": 108} ]
+    },
+    {
+        "mechanism"             : [0, 8],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.5,
+        "avg_pattern_score"     : 0.010103153281180952,
+        "mechanism_score"       : 0.010103153281180952,
+        "transitions"           : [ {"from": 0, "to": 8, "count": 25} ]
+    },
+    {
+        "mechanism"             : [9, 18, 9],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.75,
+        "avg_pattern_score"     : 0.004672630653712835,
+        "mechanism_score"       : 0.007008945980569253,
+        "transitions"           : [ {"from": 9, "to": 18, "count": 225}, {"from": 18, "to": 9, "count": 380} ]
+    },
+    {
+        "mechanism"             : [18, 16, 9],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.0039877110067408315,
+        "mechanism_score"       : 0.005316948008987775,
+        "transitions"           : [ {"from": 18, "to": 16, "count": 490}, {"from": 16, "to": 9, "count": 119} ]
+    },
+    {
+        "mechanism"             : [2, 9, 18],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.003943683442362813,
+        "mechanism_score"       : 0.005258244589817084,
+        "transitions"           : [ {"from": 2, "to": 9, "count": 51}, {"from": 9, "to": 18, "count": 225} ]
+    },
+    {
+        "mechanism"             : [3, 6],
+        "length"                : 2,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.611111111111111,
+        "avg_pattern_score"     : 0.0027514584522129494,
+        "mechanism_score"       : 0.005044340495723739,
+        "transitions"           : [ {"from": 3, "to": 6, "count": 882} ]
+    },
+    {
+        "mechanism"             : [16, 9],
+        "length"                : 2,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.6666666666666666,
+        "avg_pattern_score"     : 0.003639312657290616,
+        "mechanism_score"       : 0.004852416876387488,
+        "transitions"           : [ {"from": 16, "to": 9, "count": 119} ]
+    },
+    {
+        "mechanism"             : [18, 2],
+        "length"                : 2,
+        "support"               : 3,
+        "avg_terminal_proximity": 0.3333333333333333,
+        "avg_pattern_score"     : 0.0036263580042166627,
+        "mechanism_score"       : 0.0036263580042166627,
+        "transitions"           : [ {"from": 18, "to": 2, "count": 167} ]
+    },
+    {
+        "mechanism"             : [9, 18, 2],
+        "length"                : 3,
+        "support"               : 2,
+        "avg_terminal_proximity": 0.3333333333333333,
+        "avg_pattern_score"     : 0.003943683442362813,
+        "mechanism_score"       : 0.002629122294908542,
+        "transitions"           : [ {"from": 9, "to": 18, "count": 225}, {"from": 18, "to": 2, "count": 167} ]
+    }
+]
